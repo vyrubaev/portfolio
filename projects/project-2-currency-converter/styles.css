@@ -1,0 +1,20 @@
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-color: pink;
+  border: 3px solid green;
+  max-width: 300px;
+  padding: auto;
+}
+#result {
+  border: 2px solid grey;
+}
+
+p {
+  color: red;
+}
+input {
+ margin: 25px;
+}

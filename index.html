@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио | Инженер | Веб-разработка</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <a href="#" class="logo" aria-label="Главная">KILO.</a>
+      <nav class="nav">
+        <a href="#about" class="nav-link" data-i18n="nav.about">О себе</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Навыки</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Проекты</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a>
+      </nav>
+      <div class="header-controls">
+        <button id="langToggle" class="btn-icon" aria-label="Сменить язык" title="RU / EN">RU</button>
+        <button id="themeToggle" class="btn-icon" aria-label="Сменить тему" title="Light / Dark">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" data-i18n="about.title">О себе</h2>
+        <p class="about-lead" data-i18n="about.lead"></p>
+        <div class="about-grid">
+          <div class="about-card">
+            <span class="chip" data-i18n="about.chip.web">Web</span>
+            <p data-i18n="about.web">HTML5, CSS3, Vanilla JS, адаптив, доступность.</p>
+          </div>
+          <div class="about-card">
+            <span class="chip" data-i18n="about.chip.embedded">Embedded</span>
+            <p data-i18n="about.embedded">ESP32, STM32, C/C++, FreeRTOS, OTA.</p>
+          </div>
+          <div class="about-card">
+            <span class="chip" data-i18n="about.chip.fpga">FPGA</span>
+            <p data-i18n="about.fpga">Verilog, Vivado, цифровая логика.</p>
+          </div>
+          <div class="about-card">
+            <span class="chip" data-i18n="about.chip.iot">IoT</span>
+            <p data-i18n="about.iot">Home Assistant, Proxmox, автоматизация.</p>
+          </div>
+          <div class="about-card">
+            <span class="chip" data-i18n="about.chip.av">AV</span>
+            <p data-i18n="about.av">Проектирование аудио/видео обору�дования.</p>
+          </div>
+          <div class="about-card">
+            <span class="chip" data-i18n="about.chip.hw">Hardware</span>
+            <p data-i18n="about.hw">KiCad, печатные платы, прототипирование.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" data-i18n="skills.title">Направления и навыки</h2>
+        <div class="skills-list" id="skillsList"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="projects-header">
+          <h2 id="projects-title" data-i18n="projects.title">Проекты</h2>
+          <div class="filter" id="filter">
+            <button class="filter-btn active" data-category="all" data-i18n="projects.filter.all">Все</button>
+            <button class="filter-btn" data-category="web" data-i18n="projects.filter.web">Web</button>
+            <button class="filter-btn" data-category="embedded" data-i18n="projects.filter.embedded">Embedded</button>
+            <button class="filter-btn" data-category="fpga" data-i18n="projects.filter.fpga">FPGA</button>
+            <button class="filter-btn" data-category="iot" data-i18n="projects.filter.iot">IoT</button>
+            <button class="filter-btn" data-category="av" data-i18n="projects.filter.av">AV / HW</button>
+          </div>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" data-i18n="contact.title">Контакты</h2>
+        <div class="contact-links">
+          <a href="https://github.com" target="_blank" rel="noopener" class="contact-item" data-i18n="contact.github">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-item" data-i18n="contact.linkedin">LinkedIn</a>
+          <a href="mailto:hello@example.com" class="contact-item" data-i18n="contact.email">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-copy" data-i18n="footer.copyright"></span>
+      <div class="footer-lang-theme">
+        <button id="footerLang" class="btn-icon" data-i18n-attr="title:footer.lang">RU</button>
+        <button id="footerTheme" class="btn-icon" data-i18n-attr="title:footer.theme">🌙</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

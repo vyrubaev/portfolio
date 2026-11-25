@@ -1,0 +1,73 @@
+/* Сбрасываем отступы и делаем удобный базовый стиль */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #222; /* тёмный фон */
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Главный контейнер всей машины */
+/* Стили для заголовка */
+#drum-machine h1 {
+  font-size: 2.2rem;          /* размер текста */
+  font-weight: bold;          /* жирный шрифт */
+  text-align: center;         /* по центру */
+  margin-bottom: 15px;        /* отступ снизу */
+  letter-spacing: 1px;        /* расстояние между буквами */
+  color: #ffeb3b;             /* яркий цвет заголовка */
+  text-shadow: 1px 1px 4px #000; /* лёгкая тень для читаемости */
+}
+#drum-machine {
+  text-align: center;
+  background: #333;
+  border-radius: 15px;
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Сетка кнопок 3x3 */
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Каждая кнопка */
+.drum-pad {
+  background: #555;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  color: white;
+  padding: 15px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+/* Эффект нажатия */
+.drum-pad:active,
+.drum-pad:hover {
+  background: #777;
+  transform: scale(1.05);
+}
+
+/* Дисплей */
+#display {
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  min-height: 40px;
+  line-height: 40px;
+}
