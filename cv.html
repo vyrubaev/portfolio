@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Vyrupaev — CV</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    @page { size: A4; margin: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11pt; line-height: 1.55; color: #1e293b; background: #fff; padding: 40px 50px; }
+    .header { text-align: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #2563eb; }
+    .name { font-size: 28pt; font-weight: 800; color: #0f172a; letter-spacing: -0.5px; margin-bottom: 6px; }
+    .title { font-size: 14pt; color: #2563eb; font-weight: 600; margin-bottom: 12px; }
+    .contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; font-size: 10pt; color: #475569; }
+    .contacts a { color: #2563eb; text-decoration: none; }
+    .contacts a:hover { text-decoration: underline; }
+    .section { margin-bottom: 28px; }
+    .section-title { font-size: 13pt; font-weight: 700; color: #0f172a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 14px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; }
+    .role { margin-bottom: 18px; page-break-inside: avoid; }
+    .role-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-bottom: 4px; gap: 8px; }
+    .role-title { font-size: 12pt; font-weight: 700; color: #0f172a; }
+    .role-company { font-size: 11pt; font-weight: 500; color: #2563eb; }
+    .role-meta { display: flex; flex-wrap: wrap; gap: 16px; font-size: 9.5pt; color: #64748b; font-family: ui-monospace, monospace; margin-bottom: 10px; }
+    .highlights { list-style: none; padding-left: 0; }
+    .highlights li { position: relative; padding-left: 18px; margin-bottom: 6px; font-size: 10.5pt; color: #334155; line-height: 1.6; }
+    .highlights li::before { content: "▸"; position: absolute; left: 0; color: #2563eb; font-size: 9pt; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .skill-category { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; }
+    .skill-category-title { font-size: 10pt; font-weight: 700; color: #0f172a; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 6px; font-size: 9pt; color: #475569; }
+    .skill-tag { background: #fff; border: 1px solid #e2e8f0; border-radius: 4px; padding: 3px 8px; }
+    .projects-list { display: grid; gap: 10px; }
+    .project-item { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; }
+    .project-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+    .project-name { font-size: 10.5pt; font-weight: 700; color: #0f172a; }
+    .project-link { font-size: 9pt; color: #2563eb; text-decoration: none; }
+    .project-link:hover { text-decoration: underline; }
+    .project-desc { font-size: 9.5pt; color: #475569; margin-bottom: 6px; }
+    .project-stack { display: flex; flex-wrap: wrap; gap: 5px; font-size: 8.5pt; }
+    .stack-tag { background: #fff; border: 1px solid #e2e8f0; border-radius: 3px; padding: 2px 7px; color: #64748b; }
+    .education { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: 1px dashed #e2e8f0; }
+    .education:last-child { border-bottom: none; }
+    .education-degree { font-weight: 600; color: #0f172a; }
+    .education-school { color: #2563eb; font-weight: 500; }
+    .education-meta { font-size: 9.5pt; color: #64748b; font-family: ui-monospace, monospace; white-space: nowrap; }
+    .languages { display: flex; gap: 24px; }
+    .lang-item { display: flex; flex-direction: column; gap: 2px; }
+    .lang-name { font-weight: 600; color: #0f172a; }
+    .lang-level { font-size: 9.5pt; color: #64748b; }
+    @media print {
+      body { padding: 0; }
+      .section { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="name">Victor Vyrupaev</div>
+    <div class="title">Fullstack Developer | IoT & Systems Engineer</div>
+    <div class="contacts">
+      <a href="mailto:victor.vyrupaev@gmail.com">victor.vyrupaev@gmail.com</a>
+      <a href="https://www.linkedin.com/in/vvyrupaev/" target="_blank">linkedin.com/in/vvyrupaev</a>
+      <a href="https://github.com/vyrubaev" target="_blank">github.com/vyrubaev</a>
+      <a href="https://t.me/Dnevalnyi" target="_blank">@Dnevalnyi</a>
+      <span>Tbilisi, Georgia (UTC+4)</span>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">Summary</h2>
+    <p style="color: #334155; line-height: 1.7;">Engineer with 15+ years of experience at the intersection of embedded systems, web development, and AV automation. Proven track record of leading engineering teams, optimizing processes by 30%, and delivering end-to-end solutions — from PCB design and firmware (ESP32, STM32, FreeRTOS) to full-stack web applications (React, Node.js, Python/FastAPI) and IoT integrations (Home Assistant, MQTT, Proxmox). Open to remote work worldwide (flexible timezones). MSc in Radiophysics & Electronics.</p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Experience</h2>
+    
+    <article class="role">
+      <div class="role-header">
+        <span class="role-title">Engineer</span>
+        <span class="role-company">Dynamic Engineering</span>
+      </div>
+      <div class="role-meta">
+        <span>Israel</span>
+        <span>2020 — 2025</span>
+      </div>
+      <ul class="highlights">
+        <li>Designed and developed AV equipment control systems for commercial installations</li>
+        <li>Optimized assembly and testing processes, achieving 30% efficiency improvement</li>
+        <li>Led a team of 3 engineers, mentoring junior staff and coordinating deliverables</li>
+        <li>Implemented CI/CD pipelines for embedded firmware (ESP32/STM32) using GitHub Actions</li>
+        <li>Integrated MQTT-based device communication with Home Assistant and custom dashboards</li>
+      </ul>
+    </article>
+
+    <article class="role">
+      <div class="role-header">
+        <span class="role-title">Installation Engineer</span>
+        <span class="role-company">Fox Audio</span>
+      </div>
+      <div class="role-meta">
+        <span>Moscow</span>
+        <span>2008 — 2020</span>
+      </div>
+      <ul class="highlights">
+        <li>Installed and commissioned professional AV systems for large commercial venues</li>
+        <li>Designed connection schematics and integrated multi-vendor equipment (Crestron, AMX, DSP)</li>
+        <li>Managed projects from specification through handover, coordinating with clients and contractors</li>
+        <li>Provided technical training and ongoing support for end-users</li>
+      </ul>
+    </article>
+
+    <article class="role">
+      <div class="role-header">
+        <span class="role-title">Support Engineer</span>
+        <span class="role-company">Philips</span>
+      </div>
+      <div class="role-meta">
+        <span>Moscow</span>
+        <span>2006 — 2007</span>
+      </div>
+      <ul class="highlights">
+        <li>Provided technical support for medical imaging equipment (CT/MRI systems)</li>
+        <li>Performed diagnostics, calibration, and repair of visualization hardware</li>
+        <li>Maintained service documentation and contributed to knowledge base</li>
+      </ul>
+    </article>
+
+    <article class="role">
+      <div class="role-header">
+        <span class="role-title">Lab Technician</span>
+        <span class="role-company">RUDN University</span>
+      </div>
+      <div class="role-meta">
+        <span>Moscow</span>
+        <span>2005 — 2007</span>
+      </div>
+      <ul class="highlights">
+        <li>Prepared and conducted laboratory sessions for Radiophysics department</li>
+        <li>Maintained and calibrated precision measurement equipment</li>
+        <li>Assisted in research activities and student project supervision</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Key Projects</h2>
+    <div class="projects-list">
+      <article class="project-item">
+        <div class="project-header">
+          <span class="project-name">TV-Lift-Controller</span>
+          <a href="https://github.com/vyrubaev/TV-Lift-Controller" class="project-link" target="_blank">GitHub</a>
+        </div>
+        <p class="project-desc">ESP32-based motorized TV lift controller with FastAPI backend, Flutter/React frontend, OTA updates, and MQTT/Home Assistant integration.</p>
+        <div class="project-stack">
+          <span class="stack-tag">ESP32</span><span class="stack-tag">FastAPI</span><span class="stack-tag">Flutter</span><span class="stack-tag">React</span><span class="stack-tag">MQTT</span><span class="stack-tag">OTA</span>
+        </div>
+      </article>
+      <article class="project-item">
+        <div class="project-header">
+          <span class="project-name">MyServerMonitor</span>
+          <a href="https://github.com/vyrubaev/MyServerMonitor" class="project-link" target="_blank">GitHub</a>
+        </div>
+        <p class="project-desc">iOS server monitoring app (Swift/SwiftUI) with uptime checks, CPU/RAM/disk metrics, and push notifications.</p>
+        <div class="project-stack">
+          <span class="stack-tag">Swift</span><span class="stack-tag">SwiftUI</span><span class="stack-tag">iOS</span><span class="stack-tag">Push Notifications</span><span class="stack-tag">REST API</span>
+        </div>
+      </article>
+      <article class="project-item">
+        <div class="project-header">
+          <span class="project-name">game5color (Telegram Mini App)</span>
+          <a href="https://game5color.vercel.app" class="project-link" target="_blank">Live Demo</a>
+        </div>
+        <p class="project-desc">Logic puzzle for Telegram Mini Apps: crack the secret color combination via drag-and-drop, bilingual RU/EN.</p>
+        <div class="project-stack">
+          <span class="stack-tag">React 19</span><span class="stack-tag">Vite</span><span class="stack-tag">i18next</span><span class="stack-tag">MQTT</span><span class="stack-tag">Telegram Web App</span>
+        </div>
+      </article>
+      <article class="project-item">
+        <div class="project-header">
+          <span class="project-name">iot-hub</span>
+          <a href="https://github.com/vyrubaev/iot-hub" class="project-link" target="_blank">GitHub</a>
+        </div>
+        <p class="project-desc">JavaScript IoT hub for sensor data aggregation, MQTT broker, web dashboard, Home Assistant & Proxmox integration.</p>
+        <div class="project-stack">
+          <span class="stack-tag">Node.js</span><span class="stack-tag">MQTT</span><span class="stack-tag">Home Assistant</span><span class="stack-tag">Proxmox</span><span class="stack-tag">Web Dashboard</span>
+        </div>
+      </article>
+      <article class="project-item">
+        <div class="project-header">
+          <span class="project-name">my-portfolio</span>
+          <a href="https://vyrubaev.github.io/my-portfolio/" class="project-link" target="_blank">Live</a>
+        </div>
+        <p class="project-desc">This portfolio: pure HTML/CSS/Vanilla JS, bilingual RU/EN, dark/light theme, responsive, GitHub Pages.</p>
+        <div class="project-stack">
+          <span class="stack-tag">HTML5</span><span class="stack-tag">CSS3</span><span class="stack-tag">Vanilla JS</span><span class="stack-tag">GitHub Pages</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <div class="skill-category-title">🌐 Frontend</div>
+        <div class="skill-list">
+          <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">Vanilla JS (ES6+)</span><span class="skill-tag">React 18/19</span><span class="skill-tag">Vite</span><span class="skill-tag">TypeScript</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">i18next</span><span class="skill-tag">Web Audio API</span><span class="skill-tag">Canvas API</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">⚙️ Backend</div>
+        <div class="skill-list">
+          <span class="skill-tag">Node.js</span><span class="skill-tag">Express</span><span class="skill-tag">FastAPI</span><span class="skill-tag">Python</span><span class="skill-tag">SQL (PostgreSQL, SQLite)</span><span class="skill-tag">REST API</span><span class="skill-tag">GraphQL</span><span class="skill-tag">JWT Auth</span><span class="skill-tag">WebSockets</span><span class="skill-tag">MQTT</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">🔧 Embedded</div>
+        <div class="skill-list">
+          <span class="skill-tag">ESP32</span><span class="skill-tag">STM32</span><span class="skill-tag">C/C++</span><span class="skill-tag">FreeRTOS</span><span class="skill-tag">OTA Updates</span><span class="skill-tag">Arduino Framework</span><span class="skill-tag">PlatformIO</span><span class="skill-tag">MQTT</span><span class="skill-tag">Modbus</span><span class="skill-tag">GPIO/I2C/SPI</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">🔌 FPGA & Hardware</div>
+        <div class="skill-list">
+          <span class="skill-tag">Verilog</span><span class="skill-tag">Vivado</span><span class="skill-tag">KiCad</span><span class="skill-tag">PCB Design</span><span class="skill-tag">Schematics</span><span class="skill-tag">Digital Logic</span><span class="skill-tag">Simulation</span><span class="skill-tag">Prototyping</span><span class="skill-tag">BOM Management</span><span class="skill-tag">Altium Basics</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">☁️ DevOps & Cloud</div>
+        <div class="skill-list">
+          <span class="skill-tag">Docker</span><span class="skill-tag">Proxmox</span><span class="skill-tag">Linux Admin</span><span class="skill-tag">Git/GitHub Actions</span><span class="skill-tag">CI/CD</span><span class="skill-tag">Nginx</span><span class="skill-tag">Vercel</span><span class="skill-tag">AWS Basics</span><span class="skill-tag">Home Assistant</span><span class="skill-tag">MQTT Broker</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title">🎛️ AV & Automation</div>
+        <div class="skill-list">
+          <span class="skill-tag">AV System Design</span><span class="skill-tag">Crestron/AMX Basics</span><span class="skill-tag">DSP Programming</span><span class="skill-tag">Control Systems</span><span class="skill-tag">Home Assistant</span><span class="skill-tag">KNX Basics</span><span class="skill-tag">RS-232/485</span><span class="skill-tag">IR/RF Control</span><span class="skill-tag">Project Documentation</span><span class="skill-tag">Commissioning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Education</h2>
+    <div class="education">
+      <div>
+        <div class="education-degree">MSc, Radiophysics & Electronics</div>
+        <div class="education-school">RUDN University (Peoples' Friendship University of Russia)</div>
+      </div>
+      <div class="education-meta">2002 — 2007</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Languages</h2>
+    <div class="languages">
+      <div class="lang-item">
+        <span class="lang-name">Russian</span>
+        <span class="lang-level">Native</span>
+      </div>
+      <div class="lang-item">
+        <span class="lang-name">English</span>
+        <span class="lang-level">B2+ (Professional Working Proficiency)</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Remote Work</h2>
+    <p style="color: #334155; line-height: 1.7;">Timezone: UTC+4 (Tbilisi, Georgia) — flexible for any timezone.<br>
+    Tools: Zoom, Slack, GitHub, Jira, Notion, Google Workspace.<br>
+    Availability: Full-time / Contract / Freelance / Upwork.</p>
+  </section>
+</body>
+</html>

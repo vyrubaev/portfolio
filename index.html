@@ -3,15 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Портфолио | Инженер | Веб-разработка</title>
+  <meta name="description" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer. 15+ years experience in embedded systems, web development, AV automation. Open to remote work worldwide." />
+  <meta name="keywords" content="Fullstack Developer, IoT, Embedded Systems, ESP32, STM32, React, Node.js, Python, Remote Work, AV Automation" />
+  <meta name="author" content="Victor Vyrupaev" />
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vyrubaev.github.io/my-portfolio/" />
+  <meta property="og:title" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer" />
+  <meta property="og:description" content="15+ years experience in embedded systems, web development, AV automation. Open to remote work worldwide." />
+  <meta property="og:image" content="https://vyrubaev.github.io/my-portfolio/screenshots/portfolio-main.png" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer" />
+  <meta name="twitter:description" content="15+ years experience in embedded systems, web development, AV automation. Open to remote work worldwide." />
+  <meta name="twitter:image" content="https://vyrubaev.github.io/my-portfolio/screenshots/portfolio-main.png" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
+  
+  <title>Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="header">
     <div class="header-inner container">
-      <a href="#" class="logo" aria-label="Главная">KILO.</a>
+      <a href="#" class="logo" aria-label="Главная">VY.</a>
       <nav class="nav">
         <a href="#about" class="nav-link" data-i18n="nav.about">О себе</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Опыт</a>
         <a href="#skills" class="nav-link" data-i18n="nav.skills">Навыки</a>
         <a href="#projects" class="nav-link" data-i18n="nav.projects">Проекты</a>
         <a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a>
@@ -24,6 +48,24 @@
   </header>
 
   <main>
+    <!-- Hero Section -->
+    <section id="hero" class="section hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-content">
+          <h1 id="hero-title" class="hero-title" data-i18n="hero.title">Fullstack Developer | IoT & Systems Engineer</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Создаю надежные веб-приложения, встраиваемые системы и автоматизацию. 15+ лет опыта. Открыт к удалённой работе в любом часовом поясе.</p>
+          <div class="hero-badge" data-i18n="hero.badge">Open to remote work — any timezone</div>
+          <div class="hero-cta">
+            <a href="cv.pdf" class="btn btn-primary" download data-i18n="hero.ctaDownload">Скачать CV</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Связаться</a>
+            <a href="https://www.linkedin.com/in/vvyrupaev/" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="hero.ctaLinkedIn">LinkedIn</a>
+            <a href="https://www.upwork.com/freelancers/~0123456789abcdef" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="hero.ctaUpwork">Upwork</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
     <section id="about" class="section about" aria-labelledby="about-title">
       <div class="container">
         <h2 id="about-title" data-i18n="about.title">О себе</h2>
@@ -47,7 +89,7 @@
           </div>
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.av">AV</span>
-            <p data-i18n="about.av">Проектирование аудио/видео обору�дования.</p>
+            <p data-i18n="about.av">Проектирование аудио/видео оборудования.</p>
           </div>
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.hw">Hardware</span>
@@ -57,13 +99,39 @@
       </div>
     </section>
 
-    <section id="skills" class="section skills" aria-labelledby="skills-title">
+    <!-- Experience Section -->
+    <section id="experience" class="section experience" aria-labelledby="experience-title">
       <div class="container">
-        <h2 id="skills-title" data-i18n="skills.title">Направления и навыки</h2>
-        <div class="skills-list" id="skillsList"></div>
+        <h2 id="experience-title" data-i18n="experience.title">Опыт работы</h2>
+        <div class="timeline" id="timeline"></div>
       </div>
     </section>
 
+    <!-- Achievements Section -->
+    <section id="achievements" class="section achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <h2 id="achievements-title" data-i18n="achievements.title">Достижения</h2>
+        <div class="achievements-grid" id="achievementsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Remote Work Section -->
+    <section id="remote" class="section remote" aria-labelledby="remote-title">
+      <div class="container">
+        <h2 id="remote-title" data-i18n="remote.title">Удалённая работа</h2>
+        <div class="remote-grid" id="remoteGrid"></div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" data-i18n="skills.title">Технологический стек</h2>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
     <section id="projects" class="section projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="projects-header">
@@ -81,14 +149,13 @@
       </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="container">
         <h2 id="contact-title" data-i18n="contact.title">Контакты</h2>
-        <div class="contact-links">
-          <a href="https://github.com" target="_blank" rel="noopener" class="contact-item" data-i18n="contact.github">GitHub</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-item" data-i18n="contact.linkedin">LinkedIn</a>
-          <a href="mailto:hello@example.com" class="contact-item" data-i18n="contact.email">Email</a>
-        </div>
+        <p class="contact-cta" data-i18n="contact.cta"></p>
+        <div class="contact-links" id="contactLinks"></div>
+        <div class="contact-location" data-i18n="contact.location"></div>
       </div>
     </section>
   </main>
