@@ -220,7 +220,7 @@
         <span class="contact-icon">✉️</span>
         <span>${contact.email}</span>
       </a>
-      <a href="https://t.me/Dnevalnyi" target="_blank" rel="noopener" class="contact-item">
+      <a href="https://t.me/Dnevalniy" target="_blank" rel="noopener" class="contact-item">
         <span class="contact-icon">📱</span>
         <span>${contact.telegram}</span>
       </a>
