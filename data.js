@@ -25,49 +25,44 @@ const PORTFOLIO_DATA = {
       title: "Опыт работы",
       items: [
         {
-          role: "Engineer",
-          company: "Dynamic Engineering",
-          location: "Израиль",
-          period: "2020 — 2025",
+          role: "Ведущий инженер-электронщик и разработчик IoT-систем (Team Lead)",
+          company: "Dynamic Engineering by Pasha",
+          location: "Израиль / Удалённо",
+          period: "Сентябрь 2020 — Август 2025",
           highlights: [
-            "Проектирование и разработка систем управления АВ-оборудованием",
-            "Оптимизация процессов сборки и тестирования на 30%",
-            "Руководство командой из 3 инженеров",
-            "Внедрение CI/CD для встраиваемых систем"
+            "Встраиваемое ПО (C/C++, ESP32): спроектировал и написал с нуля прошивку для контроллеров моторизованных приводов (конечные автоматы, обработка прерываний и концевых датчиков, защита от сбоев).",
+            "Удалённое управление и OTA: реализовал безопасное обновление прошивок по воздуху (OTA), телеметрию и управление через Wi-Fi, REST API и WebSockets.",
+            "Веб-интерфейсы диагностики: разработал встроенный адаптивный интерфейс (JavaScript, HTML/CSS) с разделением ролей доступа (режим пользователя и сервисный режим пусконаладки).",
+            "Координация и процессы: вёл кодовую базу в Git, проводил стендовые испытания, стандартизировал пусконаладку и руководил инженерной командой на проектах."
           ]
         },
         {
-          role: "Installation Engineer",
-          company: "Fox Audio",
+          role: "Сетевой и системный инженер / Инженер системной интеграции",
+          company: "ООО «Фокс Аудио»",
           location: "Москва",
-          period: "2008 — 2020",
+          period: "Декабрь 2007 — Июль 2020",
           highlights: [
-            "Монтаж и наладка профессиональных аудио/видео систем",
-            "Проектирование схем соединений и интеграция оборудования",
-            "Работа с крупными коммерческими объектами",
-            "Техническая поддержка и обучение клиентов"
+            "Сетевая инфраструктура (MikroTik): проектирование и администрирование локальных сетей, маршрутизация, сегментация трафика (VLAN), настройка фаерволов и защищённых VPN-туннелей для удалённого доступа и мониторинга.",
+            "Интеграция и автоматизация: пусконаладка контроллеров (Crestron, Control4, Extron) и сопряжение оборудования по протоколам IP, RS-232, RS-485, DALI и Modbus.",
+            "Траблшутинг (L2/L3): удалённая и выездная диагностика сложных сбоев на стыке оборудования, сети и ПО."
           ]
         },
         {
-          role: "Support Engineer",
-          company: "Philips",
+          role: "Инженер технической поддержки (2-я линия / L2)",
+          company: "Philips Electronics",
           location: "Москва",
-          period: "2006 — 2007",
+          period: "Июнь 2006 — Декабрь 2007",
           highlights: [
-            "Техническая поддержка медицинского оборудования",
-            "Диагностика и ремонт систем визуализации",
-            "Работа с документацией и сервисными бюллетенями"
+            "Удалённая диагностика аппаратных и программных неисправностей электроники и АВ-комплексов по принципиальным схемам и сервисной документации, ведение базы знаний."
           ]
         },
         {
-          role: "Lab Technician",
-          company: "RUDN University",
+          role: "Лаборант / Инженер научной лаборатории",
+          company: "РУДН (Кафедра радиофизики и электроники)",
           location: "Москва",
           period: "2005 — 2007",
           highlights: [
-            "Подготовка и проведение лабораторных работ",
-            "Обслуживание измерительного оборудования",
-            "Помощь в научных исследованиях кафедры"
+            "Работа со сложным измерительным и научным оборудованием (осциллографы, генераторы сигналов, спектроанализаторы), проведение лабораторных испытаний и техническое сопровождение исследований кафедры."
           ]
         }
       ]
@@ -126,6 +121,13 @@ const PORTFOLIO_DATA = {
       copyright: "© 2026 Портфолио. Все права защищены.",
       lang: "Язык",
       theme: "Тема"
+    },
+    education: {
+      title: "Образование",
+      university: "Российский университет дружбы народов (РУДН)",
+      faculty: "Факультет физико-математических и естественных наук",
+      specialty: "Радиофизика и электроники",
+      graduation: "2007"
     }
   },
   en: {
@@ -154,49 +156,44 @@ const PORTFOLIO_DATA = {
       title: "Experience",
       items: [
         {
-          role: "Engineer",
-          company: "Dynamic Engineering",
-          location: "Israel",
-          period: "2020 — 2025",
+          role: "Lead Electronics & IoT Systems Engineer (Team Lead)",
+          company: "Dynamic Engineering by Pasha",
+          location: "Israel / Remote",
+          period: "September 2020 — August 2025",
           highlights: [
-            "Designed and developed AV equipment control systems",
-            "Optimized assembly and testing processes by 30%",
-            "Led a team of 3 engineers",
-            "Implemented CI/CD for embedded systems"
+            "Embedded Firmware (C/C++, ESP32): Architected and developed firmware from scratch for motorized actuator controllers, implementing state machines, interrupt handling, limit-switch logic, and fail-safe protection.",
+            "Remote Telemetry & OTA: Built secure Over-The-Air (OTA) firmware update pipelines, Wi-Fi connectivity, REST APIs, and WebSockets for remote control and diagnostics.",
+            "Diagnostic Web UI: Developed embedded responsive web interfaces (JavaScript, HTML/CSS) with role-based access control (end-user mode vs. field commissioning mode).",
+            "Leadership & Testing: Managed Git repositories, conducted bench testing, standardized commissioning workflows, and led an engineering project team."
           ]
         },
         {
-          role: "Installation Engineer",
+          role: "Network & Systems Integration Engineer",
           company: "Fox Audio",
           location: "Moscow",
-          period: "2008 — 2020",
+          period: "December 2007 — July 2020",
           highlights: [
-            "Installation and commissioning of professional AV systems",
-            "Designed connection schematics and equipment integration",
-            "Worked on large commercial projects",
-            "Technical support and client training"
+            "Network Infrastructure (MikroTik): Designed and maintained enterprise networks, configuring routing, VLAN segmentation, firewall rules, and secure VPN tunnels for remote access and monitoring.",
+            "System Integration: Commissioned control systems (Crestron, Control4, Extron) and integrated multi-vendor hardware over IP, RS-232, RS-485, DALI, and Modbus protocols.",
+            "L2/L3 Troubleshooting: Diagnosed and resolved complex cross-layer incidents across hardware, network infrastructure, and software."
           ]
         },
         {
-          role: "Support Engineer",
-          company: "Philips",
+          role: "Tier-2 Technical Support Engineer (L2)",
+          company: "Philips Electronics",
           location: "Moscow",
-          period: "2006 — 2007",
+          period: "June 2006 — December 2007",
           highlights: [
-            "Technical support for medical imaging equipment",
-            "Diagnostics and repair of visualization systems",
-            "Worked with documentation and service bulletins"
+            "Performed remote hardware/software troubleshooting using schematics and service documentation, and maintained technical knowledge bases."
           ]
         },
         {
-          role: "Lab Technician",
-          company: "RUDN University",
+          role: "Research Laboratory Assistant",
+          company: "RUDN University (Dept. of Radiophysics & Electronics)",
           location: "Moscow",
           period: "2005 — 2007",
           highlights: [
-            "Prepared and conducted laboratory sessions",
-            "Maintained measurement equipment",
-            "Assisted in department research activities"
+            "Operated precision scientific and measurement instrumentation (oscilloscopes, signal generators, spectrum analyzers) and supported experimental research at the department."
           ]
         }
       ]
@@ -255,6 +252,13 @@ const PORTFOLIO_DATA = {
       copyright: "© 2026 Portfolio. All rights reserved.",
       lang: "Language",
       theme: "Theme"
+    },
+    education: {
+      title: "Education",
+      university: "Russian University of Friendship of Peoples (RUDN)",
+      faculty: "Faculty of Physical-Mathematical and Natural Sciences",
+      specialty: "Radio Physics and Electronics",
+      graduation: "2007"
     }
   },
   projects: [
