@@ -3,18 +3,18 @@ const PORTFOLIO_DATA = {
     nav: { about: "О себе", skills: "Навыки", projects: "Проекты", contact: "Контакты" },
     hero: {
       title: "Fullstack Developer | IoT & Systems Engineer",
-      subtitle: "Создаю надежные веб-приложения, встраиваемые системы и автоматизацию. 15+ лет опыта. Открыт к удалённой работе в любом часовом поясе.",
+      subtitle: "Создаю надежные веб-приложения, встраиваемые системы и автоматизацию. 19 лет опыта. Открыт к удалённой работе в любом часовом поясе.",
       ctaDownload: "Скачать CV",
       ctaContact: "Связаться"
     },
     about: {
       title: "О себе",
-      lead: "Инженер-универсал на стыке электроники, инфраструктуры и разработки. Помогаю превращать технические идеи в работающие продукты: от проектирования печатных плат и прошивки микроконтроллеров до развёртывания облачных серверов и веб-интерфейсов. Моя сильная сторона — умение быстро погружаться в новые технологии и доводить задачи до результата. В ежедневной работе активно использую AI-агентов для ускорения разработки, прототипирования и автоматизации рутины, а все решения обкатываю на собственной инфраструктуре: домашней лаборатории на базе Proxmox VE (контейнеры LXC/Docker, Linux, Nginx) и облачных серверах AWS. Также разрабатываю скрипты автоматизации на Python/Bash — например, создал автономный сервис мониторинга и автопереключения VPN-туннелей на MikroTik по SSH. Магистр радиофизики, 15+ лет инженерного опыта. Открыт к удалённым проектам и постоянной работе (UTC+4).",
-      meta: "MSc Radiophysics & Electronics · 15+ лет опыта · UTC+4 · RU/EN · remote",
+      lead: "Привет! Я Виктор — инженер с 19-летним опытом в системной интеграции, сетях, электронике и разработке. Прошёл путь от работы с измерительными приборами в радиофизической лаборатории и настройки корпоративных систем до проектирования печатных плат в KiCad, прошивок для микроконтроллеров и автоматизации инфраструктуры.<br><br>Мой главный принцип в любой непонятной ситуации — сначала открыть документацию, даташит или мануал, разобраться, как система устроена изнутри, и решить первопричину задачи, а не ставить временные костыли. Мне интересно понимать технологии целиком: от физического уровня сигналов и логики ПЛИС (Verilog) до контейнеров в Linux, маршрутизации MikroTik и веб-интерфейсов. В ежедневной работе активно использую AI-агентов для ускорения прототипирования и скриптов.<br><br>Полностью Autonomo работаю удалённо из Тбилиси (UTC+4): дома оборудовано рабочее место с сервером на Proxmox VE, отладочными платами (ESP32, FPGA) и базовым паяльно-измерительным инструментом, а также надёжным интернетом (оптоволокно + резервный 5G).",
+      meta: "MSc Radiophysics & Electronics · 19 лет опыта · UTC+4 · RU/EN · remote",
       chip: { web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV", hw: "Hardware" },
       web: "HTML5, CSS3, Vanilla JS, адаптив, доступность.",
       embedded: "ESP32, STM32, C/C++, FreeRTOS, OTA.",
-      fpga: "Verilog, Vivado, цифровая логика.",
+      fpga: "Verilog, GOWIN, цифровая логика.",
       iot: "Home Assistant, Proxmox, автоматизация.",
       av: "Проектирование аудио/видео оборудования.",
       hw: "KiCad, печатные платы, прототипирование."
@@ -86,7 +86,7 @@ const PORTFOLIO_DATA = {
         {
           name: "FPGA & Hardware",
           icon: "🔌",
-          items: ["Verilog", "Vivado", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management"]
+          items: ["Verilog", "GOWIN", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management"]
         },
         {
           name: "DevOps & Cloud",
@@ -129,18 +129,18 @@ const PORTFOLIO_DATA = {
     nav: { about: "About", skills: "Skills", projects: "Projects", contact: "Contact" },
     hero: {
       title: "Fullstack Developer | IoT & Systems Engineer",
-      subtitle: "Building reliable web apps, embedded systems and automation. 15+ years experience. Open to remote work in any timezone.",
+      subtitle: "Building reliable web apps, embedded systems and automation. 19 years experience. Open to remote work in any timezone.",
       ctaDownload: "Download CV",
       ctaContact: "Get in Touch"
     },
     about: {
       title: "About me",
-      lead: "Full-cycle engineer bridging electronics, infrastructure, and software development. I turn technical concepts into working products: from custom PCB design and microcontroller firmware to cloud deployment and web interfaces. My core strength is rapid learning and end-to-end execution. I actively leverage AI coding agents in my daily workflow to accelerate prototyping and automation, validating all solutions across my own infrastructure—a Proxmox VE home lab (LXC/Docker containers, Linux, Nginx) and AWS cloud servers. I also build automation scripts in Python/Bash, including an autonomous service that monitors and switches VPN tunnels on MikroTik routers via SSH. MSc in Radiophysics with 15+ years of engineering experience. Available for remote roles and projects (UTC+4).",
-      meta: "MSc Radiophysics & Electronics · 15+ years experience · UTC+4 · RU/EN · remote",
+      lead: "Hi! I\u2019m Victor \u2014 an engineer with 19 years of hands-on experience across systems integration, networking, electronics, and software development. My background spans from working with precision instruments in a radiophysics lab and deploying enterprise systems to designing custom PCBs in KiCad, writing microcontroller firmware, and automating infrastructure.<br><br>My golden rule in any unfamiliar situation is simple: read the manual, datasheet, or documentation first, understand how the system works under the hood, and solve the root cause rather than applying quick patches. I enjoy mastering the full stack of technology\u2014from hardware signals and FPGA logic (Verilog) to Linux containers, MikroTik routing, and web interfaces\u2014while using AI coding agents daily to accelerate prototyping and scripting.<br><br>I work fully remotely from Tbilisi (UTC+4) with a dedicated home setup\u2014including a Proxmox VE server, hardware dev boards (ESP32, FPGA), and essential soldering/testing tools\u2014backed by redundant connectivity (fiber internet + 5G).",
+      meta: "MSc Radiophysics & Electronics · 19 years experience · UTC+4 · RU/EN · remote",
       chip: { web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV", hw: "Hardware" },
       web: "HTML5, CSS3, Vanilla JS, responsive, accessibility.",
       embedded: "ESP32, STM32, C/C++, FreeRTOS, OTA.",
-      fpga: "Verilog, Vivado, digital logic.",
+      fpga: "Verilog, GOWIN, digital logic.",
       iot: "Home Assistant, Proxmox, automation.",
       av: "Audio/video equipment design.",
       hw: "KiCad, PCB, prototyping."
@@ -212,7 +212,7 @@ const PORTFOLIO_DATA = {
         {
           name: "FPGA & Hardware",
           icon: "🔌",
-          items: ["Verilog", "Vivado", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management"]
+          items: ["Verilog", "GOWIN", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management"]
         },
         {
           name: "DevOps & Cloud",
@@ -256,11 +256,11 @@ const PORTFOLIO_DATA = {
       id: "tv-lift-controller",
       category: "embedded",
       title: { ru: "TV-Lift-Controller", en: "TV-Lift-Controller" },
-      demo: "https://github.com/vyrubaev/TV-Lift-Controller",
+      demo: "",
       source: "https://github.com/vyrubaev/TV-Lift-Controller",
       desc: {
-        ru: "Контроллер TV-лифта на ESP32: FastAPI бэкенд, Flutter/React фронтенд, OTA обновления, MQTT интеграция с Home Assistant.",
-        en: "ESP32-based TV lift controller: FastAPI backend, Flutter/React frontend, OTA updates, MQTT integration with Home Assistant."
+        ru: "<strong>Задача:</strong> Автоматизация TV-лифта с дистанционным управлением и OTA-обновлениями.<br><br><strong>Решение:</strong> Контроллер на ESP32, FastAPI бэкенд, Flutter/React фронтенд, MQTT интеграция с Home Assistant.<br><br><strong>Результат:</strong> Рабочий прототип с удалённым управлением и безопасными обновлениями прошивки по воздуху.",
+        en: "<strong>Challenge:</strong> Automate a TV lift with remote control and OTA updates.<br><br><strong>Solution:</strong> ESP32-based controller, FastAPI backend, Flutter/React frontend, MQTT integration with Home Assistant.<br><br><strong>Impact:</strong> Working prototype with remote control and secure over-the-air firmware updates."
       },
       stack: ["ESP32", "FastAPI", "Flutter", "React", "MQTT", "OTA"],
       screenshot: "screenshots/controller_Tv_Lift.png"
@@ -269,14 +269,14 @@ const PORTFOLIO_DATA = {
       id: "myservermonitor",
       category: "web",
       title: { ru: "MyServerMonitor", en: "MyServerMonitor" },
-      demo: "https://github.com/vyrubaev/MyServerMonitor",
+      demo: "",
       source: "https://github.com/vyrubaev/MyServerMonitor",
       desc: {
-        ru: "iOS-приложение для мониторинга серверов: Swift/SwiftUI, проверка доступности, метрики CPU/RAM/диска, push-уведомления.",
-        en: "iOS server monitoring app: Swift/SwiftUI, uptime checks, CPU/RAM/disk metrics, push notifications."
+        ru: "<strong>Задача:</strong> Мониторинг доступности серверов с метриками и уведомлениями.<br><br><strong>Решение:</strong> iOS-приложение на Swift/SwiftUI с проверкой uptime, метриками CPU/RAM/диска и push-уведомлениями.<br><br><strong>Результат:</strong> Мобильное приложение для отслеживания состояния серверов в реальном времени.",
+        en: "<strong>Challenge:</strong> Monitor server availability with metrics and notifications.<br><br><strong>Solution:</strong> iOS app in Swift/SwiftUI with uptime checks, CPU/RAM/disk metrics, and push notifications.<br><br><strong>Impact:</strong> Mobile app for real-time server status tracking."
       },
       stack: ["Swift", "SwiftUI", "iOS", "Push Notifications", "REST API"],
-      screenshot: "screenshots/project-2.png"
+      screenshot: ""
     },
     {
       id: "game5color",
@@ -285,24 +285,24 @@ const PORTFOLIO_DATA = {
       demo: "https://game5color.vercel.app",
       source: "https://github.com/vyrubaev/game5color",
       desc: {
-        ru: "Логическая головоломка для Telegram Mini Apps: угадай секретную комбинацию цветов через drag-and-drop, подсказки по совпадениям, RU/EN.",
-        en: "Logic puzzle for Telegram Mini Apps: crack the secret color combination via drag-and-drop, match hints, bilingual RU/EN."
+        ru: "<strong>Задача:</strong> Создать логическую головоломку для Telegram Mini Apps.<br><br><strong>Решение:</strong> Игра на React 19 + Vite с угадыванием комбинации цветов, подсказками по совпадениям, поддержкой RU/EN.<br><br><strong>Результат:</strong> Работающий Telegram Mini App с интерфейсом на двух языках.",
+        en: "<strong>Challenge:</strong> Create a logic puzzle for Telegram Mini Apps.<br><br><strong>Solution:</strong> Game built with React 19 + Vite, color-combination guessing, match hints, bilingual RU/EN support.<br><br><strong>Impact:</strong> Working Telegram Mini App with a bilingual interface."
       },
-      stack: ["React 19", "Vite", "i18next", "MQTT", "CSS3", "Telegram Web App"],
+      stack: ["React 19", "Vite", "i18next", "CSS3", "Telegram Web App"],
       screenshot: "screenshots/project-color-code.png"
     },
     {
       id: "m2-fpga-board",
       category: "fpga",
-      title: { ru: "m2 FPGA Board", en: "m2 FPGA Board" },
+      title: { ru: "M.2 FPGA DevBoard (В разработке)", en: "M.2 FPGA DevBoard (In Progress)" },
       demo: "#",
       source: "#",
       desc: {
-        ru: "FPGA-плата m2: цифровая логика на Verilog, сборка в Vivado, прототипирование.",
-        en: "m2 FPGA board: digital logic in Verilog, Vivado build, prototyping."
+        ru: "<strong>Задача:</strong> Разработать FPGA-плату в форм-факторе M.2 с цифровой логикой.<br><br><strong>Решение:</strong> Проектирование в KiCad, цифровая логика на Verilog, сборка в GOWIN, прототипирование.<br><br><strong>Результат:</strong> Платы в разработке, отладка интерфейсов FT2232H и M.2.",
+        en: "<strong>Challenge:</strong> Develop an M.2 form-factor FPGA board with digital logic.<br><br><strong>Solution:</strong> PCB design in KiCad, digital logic in Verilog, GOWIN build, prototyping.<br><br><strong>Impact:</strong> Board in development, FT2232H and M.2 interface debugging."
       },
-      stack: ["Verilog", "Vivado", "FPGA", "Digital Logic"],
-      screenshot: "screenshots/controller_Tv_Lift.png"
+      stack: ["FPGA", "Verilog", "GOWIN", "KiCad", "PCB Design", "FT2232H", "M.2", "SDR"],
+      screenshot: "screenshots/M2_slot_Lenovo_FPGA.png"
     }
   ]
 };

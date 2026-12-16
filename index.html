@@ -3,36 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer. 15+ years embedded & web experience. Remote RU/EN." />
-  <meta name="keywords" content="Fullstack Developer, IoT, Embedded Systems, ESP32, STM32, React, Node.js, Python, Remote Work, AV Automation" />
+  <meta name="description" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer. 19 years embedded & web experience. Remote RU/EN." />
+  <meta name="keywords" content="Fullstack Developer, IoT, Embedded Systems, ESP32, STM32, FPGA, Verilog, KiCad, Python, Proxmox, Remote Work" />
   <meta name="author" content="Victor Vyrupaev" />
-  
+
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vyrubaev.github.io/my-portfolio/" />
+  <meta property="og:url" content="https://github.io" />
   <meta property="og:title" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer" />
-  <meta property="og:description" content="15+ years experience in embedded systems, web development, AV automation. Open to remote work worldwide." />
-  <meta property="og:image" content="https://vyrubaev.github.io/my-portfolio/screenshots/portfolio-main.png" />
+  <meta property="og:description" content="19 years experience in embedded systems, networking, web development, and automation. Open to remote work." />
+  <meta property="og:image" content="https://github.io" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer" />
-  <meta name="twitter:description" content="15+ years experience in embedded systems, web development, AV automation. Open to remote work worldwide." />
-  <meta name="twitter:image" content="https://vyrubaev.github.io/my-portfolio/screenshots/portfolio-main.png" />
-  
+
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
-  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
   <title>Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="header">
     <div class="header-inner container">
-      <a href="#" class="logo" aria-label="Главная">VVV</a>
+      <a href="#" class="logo" aria-label="Главная">
+        <span>VVV</span>
+      </a>
       <nav class="nav">
         <a href="#about" class="nav-link" data-i18n="nav.about">О себе</a>
         <a href="#experience" class="nav-link" data-i18n="nav.experience">Опыт</a>
@@ -54,7 +48,7 @@
       <div class="container">
         <div class="hero-content">
           <h1 id="hero-title" class="hero-title" data-i18n="hero.title">Fullstack Developer | IoT & Systems Engineer</h1>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">Создаю надёжные веб-приложения, встраиваемые системы и автоматизацию. 15+ лет опыта. Открыт к удалённой работе.</p>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Создаю надёжные веб-приложения, встраиваемые системы и автоматизацию. 19 лет инженерного опыта. Открыт к удалённой работе (UTC+4).</p>
           <div class="hero-cta">
             <a href="cv.pdf" class="btn btn-primary" download data-i18n="hero.ctaDownload">Скачать CV</a>
             <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Связаться</a>
@@ -66,9 +60,14 @@
     <!-- About Section -->
     <section id="about" class="section about" aria-labelledby="about-title">
       <div class="container">
-        <h2 id="about-title" data-i18n="about.title">О себе</h2>
-        <p class="about-lead" data-i18n="about.lead"></p>
+    <h2 id="about-title" data-i18n="about.title">О себе</h2>
+    <div class="about-intro">
+      <img src="screenshots/avatar.jpeg" alt="Victor Vyrupaev" class="about-avatar" />
+      <div class="about-text">
+        <div id="aboutLead" class="about-lead"></div>
         <div class="about-meta" data-i18n="about.meta"></div>
+      </div>
+    </div>
         <div class="about-grid">
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.web">Web</span>
@@ -80,7 +79,7 @@
           </div>
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.fpga">FPGA</span>
-            <p data-i18n="about.fpga">Verilog, Vivado, цифровая логика.</p>
+            <p data-i18n="about.fpga">Verilog, GOWIN, цифровая логика.</p>
           </div>
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.iot">IoT</span>
@@ -88,7 +87,7 @@
           </div>
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.av">AV</span>
-            <p data-i18n="about.av">Проектирование аудио/видео оборудования.</p>
+            <p data-i18n="about.av">Системная интеграция и контроллеры.</p>
           </div>
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.hw">Hardware</span>
@@ -118,8 +117,8 @@
     <section id="projects" class="section projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="projects-header">
-        <h2 id="projects-title" data-i18n="projects.title">Проекты</h2>
-      </div>
+          <h2 id="projects-title" data-i18n="projects.title">Проекты</h2>
+        </div>
         <div class="projects-grid" id="projectsGrid"></div>
       </div>
     </section>

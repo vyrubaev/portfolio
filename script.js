@@ -5,11 +5,8 @@
   const DEFAULT_THEME = "light";
 
   const langToggle = document.getElementById("langToggle");
-  const footerLang = document.getElementById("footerLang");
   const themeToggle = document.getElementById("themeToggle");
-  const footerTheme = document.getElementById("footerTheme");
   const menuToggle = document.getElementById("menuToggle");
-  const filterBtns = document.querySelectorAll(".filter-btn");
   const projectsGrid = document.getElementById("projectsGrid");
   const skillsGrid = document.getElementById("skillsGrid");
   const timeline = document.getElementById("timeline");
@@ -17,7 +14,6 @@
 
   let currentLang = DEFAULT_LANG;
   let currentTheme = DEFAULT_THEME;
-  let activeCategory = "all";
   let animationObserver = null;
 
   function getStored(key, def) {
@@ -38,9 +34,9 @@
   function applyTheme(theme) {
     currentTheme = theme;
     document.documentElement.setAttribute("data-theme", theme);
-    const icon = theme === "dark" ? "☀️" : "🌙";
-    if (themeToggle) themeToggle.textContent = icon;
-    if (footerTheme) footerTheme.textContent = icon;
+    if (themeToggle) {
+      themeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
+    }
     setStored(STORAGE_THEME, theme);
   }
 
@@ -51,8 +47,9 @@
   function applyLang(lang) {
     currentLang = lang;
     document.documentElement.lang = lang;
-    if (langToggle) langToggle.textContent = lang === "ru" ? "RU" : "EN";
-    if (footerLang) footerLang.textContent = lang === "ru" ? "RU" : "EN";
+    if (langToggle) {
+      langToggle.textContent = lang === "ru" ? "RU" : "EN";
+    }
     setStored(STORAGE_LANG, lang);
     renderAll();
   }
@@ -78,12 +75,13 @@
       const val = t(key);
       if (val !== key) el.textContent = val;
     });
-    document.querySelectorAll("[data-i18n-attr]").forEach((el) => {
-      const spec = el.getAttribute("data-i18n-attr");
-      const [attr, key] = spec.split(":");
-      const val = t(key);
-      if (val !== key) el.setAttribute(attr, val);
-    });
+  }
+
+  function renderAbout() {
+    const aboutLead = document.getElementById("aboutLead");
+    if (aboutLead) {
+      aboutLead.innerHTML = PORTFOLIO_DATA[currentLang].about.lead;
+    }
   }
 
   function renderHero() {
@@ -99,8 +97,6 @@
       const links = heroCta.querySelectorAll("a");
       if (links[0]) links[0].textContent = data.ctaDownload;
       if (links[1]) links[1].textContent = data.ctaContact;
-      if (links[2]) links[2].textContent = data.ctaLinkedIn;
-      if (links[3] && data.ctaUpwork) links[3].textContent = data.ctaUpwork;
     }
   }
 
@@ -120,7 +116,7 @@
             <span class="timeline-period">${item.period}</span>
           </div>
           <ul class="timeline-highlights">
-            ${item.highlights.map(h => `<li>${h}</li>`).join("")}
+            ${item.highlights.map((h) => `<li>${h}</li>`).join("")}
           </ul>
         </div>
       </article>
@@ -142,12 +138,10 @@
 
   function renderProjects() {
     if (!projectsGrid) return;
-    let items = PORTFOLIO_DATA.projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
-    if (activeCategory === "all") {
-      items = items.sort((a, b) => (a.category === "mini-apps") - (b.category === "mini-apps"));
-    }
+    const items = PORTFOLIO_DATA.projects;
     const view = t("projects.view");
     const source = t("projects.source");
+
     projectsGrid.innerHTML = items.map((p, index) => {
       const title = p.title[currentLang] || p.title.ru;
       const desc = p.desc[currentLang] || p.desc.ru;
@@ -155,17 +149,24 @@
       const thumb = p.screenshot
         ? `<img class="project-thumb" src="${p.screenshot}" alt="${title}" loading="lazy" />`
         : `<div class="project-thumb placeholder" aria-label="${title}"><code>${title}</code></div>`;
+
+      const hasDemo = p.demo && p.demo !== "#";
+      const hasSource = p.source && p.source !== "#";
+      const actionsHtml = (hasDemo || hasSource)
+        ? `<div class="project-actions">
+            ${hasDemo ? `<a href="${p.demo}" target="_blank" rel="noopener">${view}</a>` : ""}
+            ${hasSource ? `<a href="${p.source}" target="_blank" rel="noopener">${source}</a>` : ""}
+          </div>`
+        : "";
+
       return `
         <article class="project-card" style="--delay: ${index * 50}ms">
           ${thumb}
           <div class="project-body">
             <h3>${title}</h3>
-            <p>${desc}</p>
+            <div class="project-desc">${desc}</div>
             <div class="project-tags">${tags}</div>
-            <div class="project-actions">
-              ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener">${view}</a>` : ""}
-              ${p.source ? `<a href="${p.source}" target="_blank" rel="noopener">${source}</a>` : ""}
-            </div>
+            ${actionsHtml}
           </div>
         </article>
       `;
@@ -204,20 +205,12 @@
   function renderAll() {
     translateElements();
     renderHero();
+    renderAbout();
     renderExperience();
     renderSkills();
     renderProjects();
     renderContact();
-    updateFilterButtons();
     initAnimations();
-  }
-
-  function updateFilterButtons() {
-    filterBtns.forEach((btn) => {
-      const isActive = btn.getAttribute("data-category") === activeCategory;
-      btn.classList.toggle("active", isActive);
-      btn.setAttribute("aria-pressed", isActive);
-    });
   }
 
   function initAnimations() {
@@ -245,24 +238,13 @@
     applyTheme(savedTheme);
 
     if (langToggle) langToggle.addEventListener("click", toggleLang);
-    if (footerLang) footerLang.addEventListener("click", toggleLang);
     if (themeToggle) themeToggle.addEventListener("click", toggleTheme);
-    if (footerTheme) footerTheme.addEventListener("click", toggleTheme);
-
-    filterBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeCategory = btn.getAttribute("data-category");
-        renderProjects();
-        updateFilterButtons();
-        initAnimations();
-      });
-    });
 
     if (menuToggle) {
       menuToggle.addEventListener("click", () => {
         const nav = document.querySelector(".nav");
         if (nav) nav.classList.toggle("nav-open");
-        if (menuToggle) menuToggle.setAttribute("aria-expanded", nav ? nav.classList.contains("nav-open") : false);
+        menuToggle.setAttribute("aria-expanded", nav ? nav.classList.contains("nav-open") : false);
       });
     }
 
