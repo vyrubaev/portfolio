@@ -8,17 +8,17 @@
   const footerLang = document.getElementById("footerLang");
   const themeToggle = document.getElementById("themeToggle");
   const footerTheme = document.getElementById("footerTheme");
+  const menuToggle = document.getElementById("menuToggle");
   const filterBtns = document.querySelectorAll(".filter-btn");
   const projectsGrid = document.getElementById("projectsGrid");
   const skillsGrid = document.getElementById("skillsGrid");
   const timeline = document.getElementById("timeline");
-  const achievementsGrid = document.getElementById("achievementsGrid");
-  const remoteGrid = document.getElementById("remoteGrid");
   const contactLinks = document.getElementById("contactLinks");
 
   let currentLang = DEFAULT_LANG;
   let currentTheme = DEFAULT_THEME;
   let activeCategory = "all";
+  let animationObserver = null;
 
   function getStored(key, def) {
     try {
@@ -89,20 +89,18 @@
   function renderHero() {
     const heroTitle = document.getElementById("hero-title");
     const heroSubtitle = document.querySelector(".hero-subtitle");
-    const heroBadge = document.querySelector(".hero-badge");
     const heroCta = document.querySelector(".hero-cta");
     if (!heroTitle) return;
 
     const data = PORTFOLIO_DATA[currentLang].hero;
     heroTitle.textContent = data.title;
     if (heroSubtitle) heroSubtitle.textContent = data.subtitle;
-    if (heroBadge) heroBadge.textContent = data.badge;
     if (heroCta) {
       const links = heroCta.querySelectorAll("a");
-      links[0].textContent = data.ctaDownload;
-      links[1].textContent = data.ctaContact;
-      links[2].textContent = data.ctaLinkedIn;
-      links[3].textContent = data.ctaUpwork;
+      if (links[0]) links[0].textContent = data.ctaDownload;
+      if (links[1]) links[1].textContent = data.ctaContact;
+      if (links[2]) links[2].textContent = data.ctaLinkedIn;
+      if (links[3] && data.ctaUpwork) links[3].textContent = data.ctaUpwork;
     }
   }
 
@@ -129,52 +127,25 @@
     `).join("");
   }
 
-  function renderAchievements() {
-    if (!achievementsGrid) return;
-    const achievements = PORTFOLIO_DATA[currentLang].achievements;
-    achievementsGrid.innerHTML = achievements.items.map((item, index) => `
-      <div class="achievement-card" style="--delay: ${index * 100}ms">
-        <div class="achievement-value">${item.value}</div>
-        <div class="achievement-label">${item.label}</div>
-      </div>
-    `).join("");
-  }
-
-  function renderRemote() {
-    if (!remoteGrid) return;
-    const remote = PORTFOLIO_DATA[currentLang].remote;
-    remoteGrid.innerHTML = `
-      <div class="remote-card">
-        <h3>${remote.title}</h3>
-        <p>${remote.timezone}</p>
-        <p>${remote.tools}</p>
-        <p>${remote.languages}</p>
-        <p>${remote.availability}</p>
-      </div>
-    `;
-  }
-
   function renderSkills() {
     if (!skillsGrid) return;
     const skills = PORTFOLIO_DATA[currentLang].skills;
     skillsGrid.innerHTML = skills.categories.map((cat, catIndex) => `
       <article class="skill-category" style="--delay: ${catIndex * 100}ms">
-        <div class="skill-category-header">
-          <span class="skill-category-icon">${cat.icon}</span>
-          <h3>${cat.name}</h3>
+        <h3>${cat.name}</h3>
+        <div class="skill-tags inline">
+          ${cat.items.map((item) => `<span>${item}</span>`).join("")}
         </div>
-        <ul class="skill-tags">
-          ${cat.items.map((item, itemIndex) => `
-            <li style="--delay: ${itemIndex * 30}ms">${item}</li>
-          `).join("")}
-        </ul>
       </article>
     `).join("");
   }
 
   function renderProjects() {
     if (!projectsGrid) return;
-    const items = PORTFOLIO_DATA.projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
+    let items = PORTFOLIO_DATA.projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
+    if (activeCategory === "all") {
+      items = items.sort((a, b) => (a.category === "mini-apps") - (b.category === "mini-apps"));
+    }
     const view = t("projects.view");
     const source = t("projects.source");
     projectsGrid.innerHTML = items.map((p, index) => {
@@ -183,7 +154,7 @@
       const tags = p.stack.map((s) => `<span>${s}</span>`).join("");
       const thumb = p.screenshot
         ? `<img class="project-thumb" src="${p.screenshot}" alt="${title}" loading="lazy" />`
-        : `<div class="project-thumb" aria-label="${title}">${title}</div>`;
+        : `<div class="project-thumb placeholder" aria-label="${title}"><code>${title}</code></div>`;
       return `
         <article class="project-card" style="--delay: ${index * 50}ms">
           ${thumb}
@@ -192,8 +163,8 @@
             <p>${desc}</p>
             <div class="project-tags">${tags}</div>
             <div class="project-actions">
-              <a href="${p.demo}" target="_blank" rel="noopener">${view}</a>
-              <a href="${p.source}" target="_blank" rel="noopener">${source}</a>
+              ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener">${view}</a>` : ""}
+              ${p.source ? `<a href="${p.source}" target="_blank" rel="noopener">${source}</a>` : ""}
             </div>
           </div>
         </article>
@@ -234,8 +205,6 @@
     translateElements();
     renderHero();
     renderExperience();
-    renderAchievements();
-    renderRemote();
     renderSkills();
     renderProjects();
     renderContact();
@@ -252,20 +221,21 @@
   }
 
   function initAnimations() {
+    if (animationObserver) {
+      animationObserver.disconnect();
+    }
     const animatedElements = document.querySelectorAll(
-      ".timeline-item, .achievement-card, .skill-category, .project-card, .remote-card, .about-card, .contact-item"
+      ".timeline-item, .skill-category, .project-card, .about-card, .contact-item"
     );
-
-    const observer = new IntersectionObserver((entries) => {
+    animationObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
+          animationObserver.unobserve(entry.target);
         }
       });
     }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
-
-    animatedElements.forEach((el) => observer.observe(el));
+    animatedElements.forEach((el) => animationObserver.observe(el));
   }
 
   function init() {
@@ -284,6 +254,22 @@
         activeCategory = btn.getAttribute("data-category");
         renderProjects();
         updateFilterButtons();
+        initAnimations();
+      });
+    });
+
+    if (menuToggle) {
+      menuToggle.addEventListener("click", () => {
+        const nav = document.querySelector(".nav");
+        if (nav) nav.classList.toggle("nav-open");
+        if (menuToggle) menuToggle.setAttribute("aria-expanded", nav ? nav.classList.contains("nav-open") : false);
+      });
+    }
+
+    document.querySelectorAll(".nav-link").forEach((el) => {
+      el.addEventListener("click", () => {
+        const nav = document.querySelector(".nav");
+        if (nav) nav.classList.remove("nav-open");
       });
     });
   }

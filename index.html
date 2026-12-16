@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer. 15+ years experience in embedded systems, web development, AV automation. Open to remote work worldwide." />
+  <meta name="description" content="Victor Vyrupaev — Fullstack Developer | IoT & Systems Engineer. 15+ years embedded & web experience. Remote RU/EN." />
   <meta name="keywords" content="Fullstack Developer, IoT, Embedded Systems, ESP32, STM32, React, Node.js, Python, Remote Work, AV Automation" />
   <meta name="author" content="Victor Vyrupaev" />
   
@@ -41,6 +41,7 @@
         <a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a>
       </nav>
       <div class="header-controls">
+        <button id="menuToggle" class="btn-icon" aria-label="Меню навигации" aria-expanded="false">☰</button>
         <button id="langToggle" class="btn-icon" aria-label="Сменить язык" title="RU / EN">RU</button>
         <button id="themeToggle" class="btn-icon" aria-label="Сменить тему" title="Light / Dark">🌙</button>
       </div>
@@ -53,13 +54,11 @@
       <div class="container">
         <div class="hero-content">
           <h1 id="hero-title" class="hero-title" data-i18n="hero.title">Fullstack Developer | IoT & Systems Engineer</h1>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">Создаю надежные веб-приложения, встраиваемые системы и автоматизацию. 15+ лет опыта. Открыт к удалённой работе в любом часовом поясе.</p>
-          <div class="hero-badge" data-i18n="hero.badge">Open to remote work — any timezone</div>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Создаю надёжные веб-приложения, встраиваемые системы и автоматизацию. 15+ лет опыта. Открыт к удалённой работе.</p>
           <div class="hero-cta">
             <a href="cv.pdf" class="btn btn-primary" download data-i18n="hero.ctaDownload">Скачать CV</a>
             <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Связаться</a>
             <a href="https://www.linkedin.com/in/vvyrupaev/" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="hero.ctaLinkedIn">LinkedIn</a>
-            <a href="https://www.upwork.com/freelancers/~0123456789abcdef" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="hero.ctaUpwork">Upwork</a>
           </div>
         </div>
       </div>
@@ -70,6 +69,7 @@
       <div class="container">
         <h2 id="about-title" data-i18n="about.title">О себе</h2>
         <p class="about-lead" data-i18n="about.lead"></p>
+        <div class="about-meta" data-i18n="about.meta"></div>
         <div class="about-grid">
           <div class="about-card">
             <span class="chip" data-i18n="about.chip.web">Web</span>
@@ -107,22 +107,6 @@
       </div>
     </section>
 
-    <!-- Achievements Section -->
-    <section id="achievements" class="section achievements" aria-labelledby="achievements-title">
-      <div class="container">
-        <h2 id="achievements-title" data-i18n="achievements.title">Достижения</h2>
-        <div class="achievements-grid" id="achievementsGrid"></div>
-      </div>
-    </section>
-
-    <!-- Remote Work Section -->
-    <section id="remote" class="section remote" aria-labelledby="remote-title">
-      <div class="container">
-        <h2 id="remote-title" data-i18n="remote.title">Удалённая работа</h2>
-        <div class="remote-grid" id="remoteGrid"></div>
-      </div>
-    </section>
-
     <!-- Skills Section -->
     <section id="skills" class="section skills" aria-labelledby="skills-title">
       <div class="container">
@@ -143,6 +127,7 @@
             <button class="filter-btn" data-category="fpga" data-i18n="projects.filter.fpga">FPGA</button>
             <button class="filter-btn" data-category="iot" data-i18n="projects.filter.iot">IoT</button>
             <button class="filter-btn" data-category="av" data-i18n="projects.filter.av">AV / HW</button>
+            <button class="filter-btn" data-category="mini-apps" data-i18n="projects.filter.miniApps">Учебные</button>
           </div>
         </div>
         <div class="projects-grid" id="projectsGrid"></div>

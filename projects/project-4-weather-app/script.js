@@ -14,9 +14,6 @@ const compassCont = document.getElementById("compass-container");
 
 async function getWeather(town) {
   try {
-    if (town == 'paris') {
-      alert('Something went wrong, please try again later');
-    }
     const res = await fetch(`https://weather-proxy.freecodecamp.rocks/api/city/${town}`);
     const data = await res.json();
     return data;

@@ -7,12 +7,12 @@ const PORTFOLIO_DATA = {
       ctaDownload: "Скачать CV",
       ctaContact: "Связаться",
       ctaLinkedIn: "LinkedIn",
-      ctaUpwork: "Upwork",
-      badge: "Open to remote work — any timezone"
+      ctaUpwork: "Upwork"
     },
     about: {
       title: "О себе",
       lead: "Инженер на стыке электроники, встраиваемых систем, автоматизации и веб-разработки. Собираю устройства, пишу интерфейсы и автоматизирую процессы.",
+      meta: "MSc Radiophysics & Electronics · 15+ лет опыта · UTC+4 · RU/EN · remote",
       chip: { web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV", hw: "Hardware" },
       web: "HTML5, CSS3, Vanilla JS, адаптив, доступность.",
       embedded: "ESP32, STM32, C/C++, FreeRTOS, OTA.",
@@ -72,24 +72,6 @@ const PORTFOLIO_DATA = {
         }
       ]
     },
-    achievements: {
-      title: "Достижения",
-      items: [
-        { value: "15+", label: "Лет опыта в инженерии" },
-        { value: "30%", label: "Оптимизация процессов" },
-        { value: "3", label: "Инженера в команде" },
-        { value: "MSc", label: "Radiophysics & Electronics" },
-        { value: "5", label: "Топ проектов на GitHub" },
-        { value: "2", label: "Языка (RU/EN)" }
-      ]
-    },
-    remote: {
-      title: "Удалённая работа",
-      timezone: "Часовой пояс: UTC+4 (Тбилиси), готов к любым",
-      tools: "Инструменты: Zoom, Slack, GitHub, Jira, Notion, Google Workspace",
-      languages: "Языки: Русский (родной), English (B2+)",
-      availability: "Готовность: полная занятость / контракт / фриланс / Upwork"
-    },
     skills: {
       title: "Технологический стек",
       categories: [
@@ -127,7 +109,7 @@ const PORTFOLIO_DATA = {
     },
     projects: {
       title: "Проекты",
-      filter: { all: "Все", web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV / HW" },
+      filter: { all: "Все", web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV / HW", miniApps: "Учебные" },
       view: "Демо",
       source: "Код"
     },
@@ -154,12 +136,12 @@ const PORTFOLIO_DATA = {
       ctaDownload: "Download CV",
       ctaContact: "Get in Touch",
       ctaLinkedIn: "LinkedIn",
-      ctaUpwork: "Upwork",
-      badge: "Open to remote work — any timezone"
+      ctaUpwork: "Upwork"
     },
     about: {
       title: "About me",
       lead: "Engineer at the intersection of electronics, embedded systems, automation and web development. I build devices, write interfaces and automate processes.",
+      meta: "MSc Radiophysics & Electronics · 15+ years experience · UTC+4 · RU/EN · remote",
       chip: { web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV", hw: "Hardware" },
       web: "HTML5, CSS3, Vanilla JS, responsive, accessibility.",
       embedded: "ESP32, STM32, C/C++, FreeRTOS, OTA.",
@@ -219,24 +201,6 @@ const PORTFOLIO_DATA = {
         }
       ]
     },
-    achievements: {
-      title: "Achievements",
-      items: [
-        { value: "15+", label: "Years engineering experience" },
-        { value: "30%", label: "Process optimization" },
-        { value: "3", label: "Engineers led" },
-        { value: "MSc", label: "Radiophysics & Electronics" },
-        { value: "5", label: "Top GitHub projects" },
-        { value: "2", label: "Languages (RU/EN)" }
-      ]
-    },
-    remote: {
-      title: "Remote Work",
-      timezone: "Timezone: UTC+4 (Tbilisi), flexible for any",
-      tools: "Tools: Zoom, Slack, GitHub, Jira, Notion, Google Workspace",
-      languages: "Languages: Russian (native), English (B2+)",
-      availability: "Availability: full-time / contract / freelance / Upwork"
-    },
     skills: {
       title: "Tech Stack",
       categories: [
@@ -274,7 +238,7 @@ const PORTFOLIO_DATA = {
     },
     projects: {
       title: "Projects",
-      filter: { all: "All", web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV / HW" },
+      filter: { all: "All", web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV / HW", miniApps: "Mini-apps" },
       view: "Demo",
       source: "Source"
     },
@@ -305,7 +269,7 @@ const PORTFOLIO_DATA = {
         en: "ESP32-based TV lift controller: FastAPI backend, Flutter/React frontend, OTA updates, MQTT integration with Home Assistant."
       },
       stack: ["ESP32", "FastAPI", "Flutter", "React", "MQTT", "OTA"],
-      screenshot: "screenshots/project-1.png"
+      screenshot: "screenshots/controller_Tv_Lift.png"
     },
     {
       id: "myservermonitor",
