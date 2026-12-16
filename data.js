@@ -109,7 +109,7 @@ const PORTFOLIO_DATA = {
     },
     projects: {
       title: "Проекты",
-      filter: { all: "Все", web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV / HW", miniApps: "Учебные" },
+      filter: { all: "Все", web: "Web", embedded: "Embedded", fpga: "FPGA" },
       view: "Демо",
       source: "Код"
     },
@@ -238,7 +238,7 @@ const PORTFOLIO_DATA = {
     },
     projects: {
       title: "Projects",
-      filter: { all: "All", web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV / HW", miniApps: "Mini-apps" },
+      filter: { all: "All", web: "Web", embedded: "Embedded", fpga: "FPGA" },
       view: "Demo",
       source: "Source"
     },
@@ -298,121 +298,17 @@ const PORTFOLIO_DATA = {
       screenshot: "screenshots/project-color-code.png"
     },
     {
-      id: "iot-hub",
-      category: "iot",
-      title: { ru: "iot-hub", en: "iot-hub" },
-      demo: "https://github.com/vyrubaev/iot-hub",
-      source: "https://github.com/vyrubaev/iot-hub",
+      id: "m2-fpga-board",
+      category: "fpga",
+      title: { ru: "m2 FPGA Board", en: "m2 FPGA Board" },
+      demo: "#",
+      source: "#",
       desc: {
-        ru: "IoT-хаб на JavaScript: агрегация данных с датчиков, MQTT брокер, веб-дашборд, интеграция с Home Assistant и Proxmox.",
-        en: "JavaScript IoT hub: sensor data aggregation, MQTT broker, web dashboard, Home Assistant and Proxmox integration."
+        ru: "FPGA-плата m2: цифровая логика на Verilog, сборка в Vivado, прототипирование.",
+        en: "m2 FPGA board: digital logic in Verilog, Vivado build, prototyping."
       },
-      stack: ["JavaScript", "Node.js", "MQTT", "Home Assistant", "Proxmox", "Web Dashboard"],
-      screenshot: "screenshots/project-3.png"
-    },
-    {
-      id: "my-portfolio",
-      category: "web",
-      title: { ru: "my-portfolio", en: "my-portfolio" },
-      demo: "https://vyrubaev.github.io/my-portfolio/",
-      source: "https://github.com/vyrubaev/my-portfolio",
-      desc: {
-        ru: "Этот портфолио: чистый HTML/CSS/Vanilla JS, двуязычный (RU/EN), тёмная/светлая тема, адаптивный дизайн, GitHub Pages.",
-        en: "This portfolio: pure HTML/CSS/Vanilla JS, bilingual (RU/EN), dark/light theme, responsive design, GitHub Pages."
-      },
-      stack: ["HTML5", "CSS3", "Vanilla JS", "GitHub Pages", "localStorage"],
-      screenshot: "screenshots/project-4.png"
-    },
-    {
-      id: "drum-machine",
-      category: "web",
-      title: { ru: "Drum Machine", en: "Drum Machine" },
-      demo: "./projects/project-1-drum-machine/index.html",
-      source: "./projects/project-1-drum-machine/index.html",
-      desc: {
-        ru: "Интерактивная драм-машина с девятью звуковыми клавишами, поддержкой клавиатуры и визуальным дисплеем. Проект freeCodeCamp.",
-        en: "Interactive drum machine with nine sound pads, keyboard support and a visual display. freeCodeCamp project."
-      },
-      stack: ["HTML5", "CSS3", "JS", "Audio API"],
-      screenshot: "screenshots/project-1.png"
-    },
-    {
-      id: "currency-converter",
-      category: "web",
-      title: { ru: "Конвертер валют", en: "Currency Converter" },
-      demo: "./projects/project-2-currency-converter/index.html",
-      source: "./projects/project-2-currency-converter/index.html",
-      desc: {
-        ru: "Конвертер валют на React с фиксированными курсами, выбором валют и суммы, мгновенный расчёт через useMemo.",
-        en: "React currency converter with fixed rates, currency/amount selection, instant useMemo-calculated conversion."
-      },
-      stack: ["React 18", "JS", "Babel"],
-      screenshot: "screenshots/project-2.png"
-    },
-    {
-      id: "todo-app",
-      category: "web",
-      title: { ru: "Todo App", en: "Todo App" },
-      demo: "./projects/project-3-todo-app/index.html",
-      source: "./projects/project-3-todo-app/index.html",
-      desc: {
-        ru: "Список задач с названием, датой и описанием, хранением в localStorage, редактированием, удалением и диалогом подтверждения.",
-        en: "Task manager with title, date and description, localStorage persistence, edit/delete and confirm-close dialog."
-      },
-      stack: ["HTML5", "CSS3", "JS", "localStorage"],
-      screenshot: "screenshots/project-3.png"
-    },
-    {
-      id: "weather-app",
-      category: "web",
-      title: { ru: "Погодное приложение", en: "Weather App" },
-      demo: "./projects/project-4-weather-app/index.html",
-      source: "./projects/project-4-weather-app/index.html",
-      desc: {
-        ru: "Погода по городам через API: температура, влажность, ветер, компас с анимацией стрелки, интерфейс в стиле glassmorphism.",
-        en: "Weather by city via API: temperature, humidity, wind, animated compass arrow, glassmorphism UI."
-      },
-      stack: ["HTML5", "CSS3", "JS", "Fetch API"],
-      screenshot: "screenshots/project-4.png"
-    },
-    {
-      id: "fcc-authors",
-      category: "web",
-      title: { ru: "Авторы freeCodeCamp News", en: "freeCodeCamp News Authors" },
-      demo: "./projects/project-5-fcc-authors/index.html",
-      source: "./projects/project-5-fcc-authors/index.html",
-      desc: {
-        ru: "Страница авторов с карточками (аватар, биография, ссылка) и ленивой подгрузкой новых авторов по кнопке.",
-        en: "Authors page with cards (avatar, bio, link) and lazy \"Load more\" pagination."
-      },
-      stack: ["HTML5", "CSS3", "JS", "Fetch JSON"],
-      screenshot: "screenshots/project-5.png"
-    },
-    {
-      id: "cafe-menu",
-      category: "web",
-      title: { ru: "Меню кафе", en: "Cafe Menu" },
-      demo: "./projects/project-6-cafe-menu/index.html",
-      source: "./projects/project-6-cafe-menu/index.html",
-      desc: {
-        ru: "Меню кафе с разделами «Кофе» и «Десерты», ценами, семантичной вёрсткой и фоновым изображением. Чистый HTML/CSS.",
-        en: "Cafe menu with Coffee and Desserts sections, pricing, semantic HTML and a background image. Plain HTML/CSS."
-      },
-      stack: ["HTML5", "CSS3"],
-      screenshot: "screenshots/project-6.png"
-    },
-    {
-      id: "music-player",
-      category: "web",
-      title: { ru: "Музыкальный плеер", en: "Music Player" },
-      demo: "./projects/project-7-music-player/index.html",
-      source: "./projects/project-7-music-player/index.html",
-      desc: {
-        ru: "Плеер с плейлистом из пяти треков, управлением воспроизведением, обложкой и адаптивом под мобильные.",
-        en: "Music player with a five-track playlist, playback controls, cover art and mobile-responsive layout."
-      },
-      stack: ["HTML5", "CSS3", "JS", "Web Audio API"],
-      screenshot: "screenshots/project-7.png"
+      stack: ["Verilog", "Vivado", "FPGA", "Digital Logic"],
+      screenshot: "screenshots/controller_Tv_Lift.png"
     }
   ]
 };
