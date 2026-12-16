@@ -5,13 +5,11 @@ const PORTFOLIO_DATA = {
       title: "Fullstack Developer | IoT & Systems Engineer",
       subtitle: "Создаю надежные веб-приложения, встраиваемые системы и автоматизацию. 15+ лет опыта. Открыт к удалённой работе в любом часовом поясе.",
       ctaDownload: "Скачать CV",
-      ctaContact: "Связаться",
-      ctaLinkedIn: "LinkedIn",
-      ctaUpwork: "Upwork"
+      ctaContact: "Связаться"
     },
     about: {
       title: "О себе",
-      lead: "Инженер на стыке электроники, встраиваемых систем, автоматизации и веб-разработки. Собираю устройства, пишу интерфейсы и автоматизирую процессы.",
+      lead: "Инженер-универсал на стыке электроники, инфраструктуры и разработки. Помогаю превращать технические идеи в работающие продукты: от проектирования печатных плат и прошивки микроконтроллеров до развёртывания облачных серверов и веб-интерфейсов. Моя сильная сторона — умение быстро погружаться в новые технологии и доводить задачи до результата. В ежедневной работе активно использую AI-агентов для ускорения разработки, прототипирования и автоматизации рутины, а все решения обкатываю на собственной инфраструктуре: домашней лаборатории на базе Proxmox VE (контейнеры LXC/Docker, Linux, Nginx) и облачных серверах AWS. Также разрабатываю скрипты автоматизации на Python/Bash — например, создал автономный сервис мониторинга и автопереключения VPN-туннелей на MikroTik по SSH. Магистр радиофизики, 15+ лет инженерного опыта. Открыт к удалённым проектам и постоянной работе (UTC+4).",
       meta: "MSc Radiophysics & Electronics · 15+ лет опыта · UTC+4 · RU/EN · remote",
       chip: { web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV", hw: "Hardware" },
       web: "HTML5, CSS3, Vanilla JS, адаптив, доступность.",
@@ -78,33 +76,32 @@ const PORTFOLIO_DATA = {
         {
           name: "Backend",
           icon: "⚙️",
-          items: ["Node.js", "Express", "FastAPI", "Python", "SQL (PostgreSQL, SQLite)", "REST API", "GraphQL", "JWT Auth", "WebSockets", "MQTT"]
+          items: ["Node.js", "Express", "FastAPI", "Python", "SQL (PostgreSQL, SQLite)", "REST API", "GraphQL", "JWT Auth", "WebSockets"]
         },
         {
           name: "Embedded",
           icon: "🔧",
-          items: ["ESP32", "STM32", "C/C++", "FreeRTOS", "OTA Updates", "Arduino Framework", "PlatformIO", "MQTT", "Modbus", "GPIO/I2C/SPI"]
+          items: ["ESP32", "STM32", "C/C++", "FreeRTOS", "OTA Updates", "PlatformIO", "MQTT", "Modbus", "GPIO/I2C/SPI"]
         },
         {
           name: "FPGA & Hardware",
           icon: "🔌",
-          items: ["Verilog", "Vivado", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management", "Altium Basics"]
+          items: ["Verilog", "Vivado", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management"]
         },
         {
           name: "DevOps & Cloud",
           icon: "☁️",
-          items: ["Docker", "Proxmox", "Linux Admin", "Git/GitHub Actions", "CI/CD", "Nginx", "Vercel", "AWS Basics", "Home Assistant", "MQTT Broker"]
+          items: ["Docker", "Proxmox", "Linux Admin", "Git/GitHub Actions", "CI/CD", "Nginx", "Vercel"]
         },
         {
           name: "AV & Automation",
           icon: "🎛️",
-          items: ["AV System Design", "Crestron/AMX Basics", "DSP Programming", "Control Systems", "Home Assistant", "KNX Basics", "RS-232/485", "IR/RF Control", "Project Documentation", "Commissioning"]
+          items: ["AV System Design", "DSP Programming", "Control Systems", "Home Assistant", "RS-232/485", "IR/RF Control", "Project Documentation", "Commissioning"]
         }
       ]
     },
     projects: {
       title: "Проекты",
-      filter: { all: "Все", web: "Web", embedded: "Embedded", fpga: "FPGA" },
       view: "Демо",
       source: "Код"
     },
@@ -118,9 +115,7 @@ const PORTFOLIO_DATA = {
       cta: "Открыт к предложениям — пишите на email или в LinkedIn"
     },
     footer: {
-      copyright: "© 2026 Портфолио. Все права защищены.",
-      lang: "Язык",
-      theme: "Тема"
+      copyright: "© 2026 Портфолио. Все права защищены."
     },
     education: {
       title: "Образование",
@@ -136,13 +131,11 @@ const PORTFOLIO_DATA = {
       title: "Fullstack Developer | IoT & Systems Engineer",
       subtitle: "Building reliable web apps, embedded systems and automation. 15+ years experience. Open to remote work in any timezone.",
       ctaDownload: "Download CV",
-      ctaContact: "Get in Touch",
-      ctaLinkedIn: "LinkedIn",
-      ctaUpwork: "Upwork"
+      ctaContact: "Get in Touch"
     },
     about: {
       title: "About me",
-      lead: "Engineer at the intersection of electronics, embedded systems, automation and web development. I build devices, write interfaces and automate processes.",
+      lead: "Full-cycle engineer bridging electronics, infrastructure, and software development. I turn technical concepts into working products: from custom PCB design and microcontroller firmware to cloud deployment and web interfaces. My core strength is rapid learning and end-to-end execution. I actively leverage AI coding agents in my daily workflow to accelerate prototyping and automation, validating all solutions across my own infrastructure—a Proxmox VE home lab (LXC/Docker containers, Linux, Nginx) and AWS cloud servers. I also build automation scripts in Python/Bash, including an autonomous service that monitors and switches VPN tunnels on MikroTik routers via SSH. MSc in Radiophysics with 15+ years of engineering experience. Available for remote roles and projects (UTC+4).",
       meta: "MSc Radiophysics & Electronics · 15+ years experience · UTC+4 · RU/EN · remote",
       chip: { web: "Web", embedded: "Embedded", fpga: "FPGA", iot: "IoT", av: "AV", hw: "Hardware" },
       web: "HTML5, CSS3, Vanilla JS, responsive, accessibility.",
@@ -209,33 +202,32 @@ const PORTFOLIO_DATA = {
         {
           name: "Backend",
           icon: "⚙️",
-          items: ["Node.js", "Express", "FastAPI", "Python", "SQL (PostgreSQL, SQLite)", "REST API", "GraphQL", "JWT Auth", "WebSockets", "MQTT"]
+          items: ["Node.js", "Express", "FastAPI", "Python", "SQL (PostgreSQL, SQLite)", "REST API", "GraphQL", "JWT Auth", "WebSockets"]
         },
         {
           name: "Embedded",
           icon: "🔧",
-          items: ["ESP32", "STM32", "C/C++", "FreeRTOS", "OTA Updates", "Arduino Framework", "PlatformIO", "MQTT", "Modbus", "GPIO/I2C/SPI"]
+          items: ["ESP32", "STM32", "C/C++", "FreeRTOS", "OTA Updates", "PlatformIO", "MQTT", "Modbus", "GPIO/I2C/SPI"]
         },
         {
           name: "FPGA & Hardware",
           icon: "🔌",
-          items: ["Verilog", "Vivado", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management", "Altium Basics"]
+          items: ["Verilog", "Vivado", "KiCad", "PCB Design", "Schematics", "Digital Logic", "Simulation", "Prototyping", "BOM Management"]
         },
         {
           name: "DevOps & Cloud",
           icon: "☁️",
-          items: ["Docker", "Proxmox", "Linux Admin", "Git/GitHub Actions", "CI/CD", "Nginx", "Vercel", "AWS Basics", "Home Assistant", "MQTT Broker"]
+          items: ["Docker", "Proxmox", "Linux Admin", "Git/GitHub Actions", "CI/CD", "Nginx", "Vercel"]
         },
         {
           name: "AV & Automation",
           icon: "🎛️",
-          items: ["AV System Design", "Crestron/AMX Basics", "DSP Programming", "Control Systems", "Home Assistant", "KNX Basics", "RS-232/485", "IR/RF Control", "Project Documentation", "Commissioning"]
+          items: ["AV System Design", "DSP Programming", "Control Systems", "Home Assistant", "RS-232/485", "IR/RF Control", "Project Documentation", "Commissioning"]
         }
       ]
     },
     projects: {
       title: "Projects",
-      filter: { all: "All", web: "Web", embedded: "Embedded", fpga: "FPGA" },
       view: "Demo",
       source: "Source"
     },
@@ -249,9 +241,7 @@ const PORTFOLIO_DATA = {
       cta: "Open to opportunities — reach out via email or LinkedIn"
     },
     footer: {
-      copyright: "© 2026 Portfolio. All rights reserved.",
-      lang: "Language",
-      theme: "Theme"
+      copyright: "© 2026 Portfolio. All rights reserved."
     },
     education: {
       title: "Education",
