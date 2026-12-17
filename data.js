@@ -126,10 +126,10 @@ const PORTFOLIO_DATA = {
     }
   },
   en: {
-    nav: { about: "About", skills: "Skills", projects: "Projects", contact: "Contact" },
+    nav: { about: "About",experience: "Experience", skills: "Skills", projects: "Projects", contact: "Contact" },
     hero: {
       title: "Fullstack Developer | IoT & Systems Engineer",
-      subtitle: "Building reliable web apps, embedded systems and automation. 19 years experience. Open to remote work in any timezone.",
+      subtitle: "Building reliable web apps, embedded systems and automation. 19 years of expertise. Open to remote work in any timezone.",
       ctaDownload: "Download CV",
       ctaContact: "Get in Touch"
     },
