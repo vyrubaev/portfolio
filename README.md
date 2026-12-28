@@ -10,10 +10,8 @@ Key Features
 • Light & Dark Themes: CSS custom properties with automatic state saving.
 • Responsive Layout: Mobile-first design adapting cleanly from smartphones to desktop screens.
 
-Project Structure
 
-Показать код
-Скачать диаграмму в формате SVG
+
 
 Виктор Вырупаев — Сайт-портфолио
 
